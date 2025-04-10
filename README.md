@@ -4,7 +4,5 @@ The Code is authored by [@rctlmk](https://github.com/rctlmk) and disseminated to
 ### Why This Crate?
 This crate serves as a representation of the code structure in a Rust project. It can be cloned and reproduced with minimal effort using the cargo run command.
 
-
-![App Look In Light Mode](./assets/LightModeAppRun.png)
-
-![App Look In Dark Mode](./assets/DarkModeAppRun.png)
+![App Look In Light Mode](./.assets/LightModeAppRun.png)
+![App Look In Dark Mode](./.assets/DarkModeAppRun.png)
