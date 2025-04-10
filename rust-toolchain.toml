@@ -1,0 +1,4 @@
+[toolchain]
+version = "1.88"
+channel = "nightly"
+profile = "complete"

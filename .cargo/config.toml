@@ -1,0 +1,44 @@
+[build]
+rustflags = [
+    "-C",
+    "link-arg=-fuse-ld=/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/ld",
+    "-C",
+    "link-arg=-ld_new",
+    "-C",
+    "target-cpu=native",
+    "-Z", "threads=8",
+    "-Z", "next-solver=coherence",
+]
+
+[profile.dev]
+incremental = true
+rustflags = [
+    "-C",
+    "link-arg=-fuse-ld=/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/ld",
+    "-C",
+    "link-arg=-ld_new",
+    "-C",
+    "target-cpu=native",
+    "-Z", "threads=8",
+    "-Z", "next-solver=coherence",
+]
+trim-paths = "all"
+split-debuginfo = "unpacked"
+
+[profile.release]
+lto = "fat"
+codegen-units = 1
+panic = "abort"
+strip = true
+incremental = true
+rustflags = [
+    "-C",
+    "link-arg=-fuse-ld=/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/ld",
+    "-C",
+    "link-arg=-ld_new",
+    "-C",
+    "target-cpu=native",
+    "-Z", "threads=8",
+    "-Z", "next-solver=coherence",
+]
+trim-paths = ["diagnostics", "object"]

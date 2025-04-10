@@ -1,0 +1,30 @@
+[package]
+name = "egui-plot-pie-charts"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.88"
+homepage = "https://github.com/ShabbirHasan1/egui_plot_pie_charts"
+documentation = "https://github.com/ShabbirHasan1/egui_plot_pie_charts"
+repository = "https://github.com/ShabbirHasan1/egui_plot_pie_charts"
+authors = ["Shabbir Hasan <68828793+ShabbirHasan1@users.noreply.github.com>"]
+license = "MIT"
+
+
+[features]
+default = ["mimalloc"]
+jemalloc = ["dep:jemallocator"]
+tcmalloc = ["tcmalloc/bundled"]
+snmalloc = ["dep:snmalloc-rs"]
+rpmalloc = ["dep:rpmalloc"]
+mimalloc = ["dep:mimalloc"]
+
+[dependencies]
+egui = { version = "0.31.1" }
+egui_extras = { version = "0.31.1" }
+egui_plot = { version = "0.32.1" }
+eframe = { version = "0.31.1" }
+tcmalloc = { version = "0.3", optional = true }
+snmalloc-rs = { version = "0.3", optional = true }
+rpmalloc = { version = "0.2", optional = true }
+jemallocator = { package = "tikv-jemallocator", version = "0.6" , features = ["background_threads", "unprefixed_malloc_on_supported_platforms", "disable_initial_exec_tls"], optional = true}
+mimalloc = { version = "0.1", features = ["extended"], optional = true}
